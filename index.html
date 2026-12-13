@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <p>North Star Bakery</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact and preorders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Welcome to North Star Bakery</h1>
+    <img src="media/bakery-logo_c.webp" width="240"
+         alt="North Star Bakery logo with a loaf and wheat symbol">
+    <section>
+      <h2>What we are known for</h2>
+      <p>Handmade breads, fresh pastries and cakes for everyday
+        treats and neighborhood celebrations.</p>
+    </section>
+    <section>
+      <h2>Featured item of the week: cookie assortment</h2>
+      <picture>
+        <source media="(min-width: 768px)"
+                srcset="media/bakery-feature-large_c.webp">
+        <img src="media/bakery-feature-small_c.webp" width="320"
+             alt="Assorted chocolate chip and other cookies on trays">
+      </picture>
+      <p>Share a box of cookies with family or coworkers.</p>
+      <p><a href="products.html">Explore our baked goods</a></p>
+    </section>
+    <div class="content-row">
+    <section>
+      <h2>Listen to our welcome message</h2>
+      <audio controls preload="none">
+        <source src="media/bakery-welcome_c.mp3" type="audio/mpeg">
+        Your browser cannot play this audio.
+        <a href="media/bakery-welcome_c.mp3">Open the welcome audio</a>.
+      </audio>
+    </section>
+    <section>
+      <h2>Visit us</h2>
+      <p>123 Main Street (sample location).</p>
+      <p>Monday to Saturday, 7 AM to 5 PM; Sunday closed.</p>
+    </section>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; North Star Bakery</p>
+  </footer>
+</body>
+</html>
