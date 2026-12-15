@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact and preorders | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -28,29 +29,31 @@
     <section>
       <h2>Send an inquiry</h2>
       <p>Practice form only; requests are not sent to a bakery.</p>
-      <form action="contact.html" method="post">
+      <form id="contact-form" action="contact.html" method="post">
         <fieldset>
           <legend>Contact information</legend>
           <p><label for="name">Name (required)</label>
-            <input id="name" name="name" type="text" required></p>
+            <input id="name" name="name" type="text" required aria-describedby="name-error"><span class="field-error" id="name-error" aria-live="polite"></span></p>
           <p><label for="email">Email (required)</label>
-            <input id="email" name="email" type="email" required></p>
+            <input id="email" name="email" type="email" required aria-describedby="email-error"><span class="field-error" id="email-error" aria-live="polite"></span></p>
         </fieldset>
         <fieldset>
           <legend>Request details</legend>
           <p><label for="request">Request type (required)</label>
-            <select id="request" name="request" required>
+            <select id="request" name="request" required aria-describedby="request-error">
               <option value="">Choose a request type</option>
               <option value="preorder">Preorder</option>
               <option value="question">General question</option>
-            </select></p>
+            </select><span class="field-error" id="request-error" aria-live="polite"></span></p>
           <p><label for="pickup">Preferred pickup date (for preorders)</label>
             <input id="pickup" name="pickup" type="date"></p>
           <p><label for="details">Item details or question (required)</label>
-            <textarea id="details" name="details" required></textarea></p>
+            <textarea id="details" name="details" required aria-describedby="details-error"></textarea><span class="field-error" id="details-error" aria-live="polite"></span></p>
           <p><label for="allergies">Allergy notes (optional)</label>
             <textarea id="allergies" name="allergies"></textarea></p>
         </fieldset>
+        <p><label class="remember"><input type="checkbox" id="remember-name"> Remember my name on this device</label></p>
+        <p id="form-status" role="status"></p>
         <button type="submit">Submit request</button>
       </form>
     </section>

@@ -31,3 +31,12 @@ footer p { margin:0; }
 .content-row { display:flex; flex-direction:column; gap:1rem; }
 .content-row>section { flex:1; min-width:0; }
 @media (min-width:768px) { header { flex-direction:row; align-items:center; justify-content:space-between; } main { padding:2.5rem 1.5rem 3rem; } h1 { font-size:2.7rem; } .content-row { flex-direction:row; } .content-row>section { margin-bottom:1rem; } }
+
+/* Touchstone 4 interactive controls and feedback */
+[data-favorite] { margin-bottom:.75rem; }
+[data-favorite][aria-pressed="true"] { background:var(--tan); color:var(--ink); }
+.field-error { display:block; color:#a12620; font-size:.95rem; font-weight:bold; }
+[aria-invalid="true"] { border:2px solid #a12620; }
+.remember { display:flex; align-items:center; gap:.5rem; }
+.remember input { width:auto; }
+#form-status { font-weight:bold; }

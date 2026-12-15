@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -20,8 +21,14 @@
   </header>
   <main>
     <h1>Our baked goods</h1>
+    <section aria-labelledby="favorites-title">
+      <h2 id="favorites-title">Your favorites (<span id="favorite-count">0</span>)</h2>
+      <p>Save items to help plan your next bakery visit.</p>
+      <ul id="favorite-list" aria-live="polite"></ul>
+    </section>
     <section>
       <h2>Breads</h2>
+      <button type="button" data-favorite="bread" aria-pressed="false">Add to favorites</button>
       <img src="media/bakery-bread_c.webp" width="320"
            alt="Rustic bread loaves arranged in a bakery display">
       <p>Sourdough and country breads: $6–$12 per loaf.</p>
@@ -34,10 +41,12 @@
     <div class="content-row">
     <section>
       <h2>Pastries and cookies</h2>
+      <button type="button" data-favorite="pastry" aria-pressed="false">Add to favorites</button>
       <p>Croissants, cookies and seasonal pastries: $2–$6 each.</p>
     </section>
     <section>
       <h2>Cakes</h2>
+      <button type="button" data-favorite="cake" aria-pressed="false">Add to favorites</button>
       <p>Celebration cakes: $25–$60, depending on size and design.</p>
     </section>
     </div>
